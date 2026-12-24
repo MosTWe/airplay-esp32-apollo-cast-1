@@ -1,0 +1,16 @@
+{
+  "name": "ESP32 AirPlay 2 Receiver (Apollo CAST-1)",
+  "version": "latest",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "airplay2-receiver-apollo-cast-1.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
